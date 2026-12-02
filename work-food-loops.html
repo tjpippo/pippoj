@@ -7,21 +7,24 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Food Loops: redesigning restaurant surplus around the work kitchens already do. A case study by Thomas (Thaks) Jeamanukoolkit.">
 <meta property="og:image" content="images/fl-hero.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap top__in">
-    <a class="top__name" href="index.html">Thomas Jeamanukoolkit<span class="top__alt">Thaks Jeamanukoolkit</span></a>
+    <a class="top__id" href="index.html" aria-label="Thomas Jeamanukoolkit, home">
+      <img class="top__avatar" src="images/headshot-sm.jpg" alt="" width="96" height="96">
+      <span class="top__name">Thomas Jeamanukoolkit<span class="top__alt">Thaks Jeamanukoolkit</span></span>
+    </a>
     <nav class="top__nav" aria-label="Main">
-      <a href="index.html#work" aria-current="page">Work</a>
-      <a class="opt" href="index.html#experience">Experience</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Contact</a>
+      <div class="top__links">
+        <a href="index.html#work" aria-current="page">Work</a>
+        <a class="opt" href="index.html#experience">Experience</a>
+        <a href="index.html#about">About</a>
+      </div>
+      <a class="top__cta" href="index.html#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -266,7 +269,7 @@
   </div>
 </main>
 
-<footer class="wrap foot">
+<footer class="wrap cs-foot">
   <p>© 2026 Thomas (Thaks) Jeamanukoolkit · <a href="index.html#contact">Contact</a></p>
 </footer>
 
