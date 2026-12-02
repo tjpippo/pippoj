@@ -1,5 +1,5 @@
 /* ─────────────────────────────────────────────────────────────
-   Portfolio of Thaks (Pippo) Jeamanukoolkit
+   Portfolio of Thomas (Thaks) Jeamanukoolkit
    Layout: one left-aligned 1200px column. Long reads sit in a
    40rem measure beside a sticky contents rail.
    Signature: the "real problem" reframe, struck out in pencil
@@ -66,7 +66,8 @@ p{margin:0}
   border-bottom:1px solid var(--line);
 }
 .top__in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.top__name{font-weight:600;font-size:var(--t-md);color:var(--ink);text-decoration:none;white-space:nowrap}
+.top__name{font-weight:600;font-size:var(--t-md);color:var(--ink);text-decoration:none;white-space:nowrap;display:grid;line-height:1.2}
+.top__alt{font-weight:400;font-size:var(--t-xs);color:var(--graphite)}
 .top__nav{display:flex;gap:clamp(14px,2.4vw,28px)}
 .top__nav a{color:var(--ink);text-decoration:none;font-size:var(--t-sm)}
 .top__nav a:hover,.top__nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:1px}
@@ -98,8 +99,11 @@ p{margin:0}
 
 /* ── home: hero ─────────────────────────────────────────── */
 .hero{padding-block:clamp(48px,9vh,104px) clamp(40px,7vh,80px);display:grid;gap:clamp(28px,4vh,44px)}
+.hero__lead{display:grid;gap:14px}
+.who{display:grid;gap:2px}
+.who__name{font-size:var(--t-lg);font-weight:600;letter-spacing:-.01em}
+.who__alt{font-size:var(--t-sm);color:var(--graphite)}
 .hero__intro{font-size:var(--t-lg);color:var(--graphite);max-width:38rem;line-height:1.45}
-.hero__intro strong{color:var(--ink);font-weight:600}
 .hero__title{font-size:var(--t-2xl);line-height:1.04;letter-spacing:-.025em;max-width:16ch;font-weight:600}
 
 .reframes{list-style:none;margin:0;padding:0;display:grid;border-top:1px solid var(--line)}
@@ -128,9 +132,9 @@ p{margin:0}
 /* ── work cards ─────────────────────────────────────────── */
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
 .card{display:grid;gap:18px;align-content:start;color:var(--ink);text-decoration:none}
-.card__mat{border-radius:14px;overflow:hidden;aspect-ratio:4/3;display:grid;place-items:center;max-width:100%}
+.card__mat{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;display:grid;place-items:center;max-width:100%}
 .card__mat img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.card__mat--poster img{width:auto;height:88%;object-fit:contain;box-shadow:0 18px 40px -22px rgba(24,33,43,.45);border-radius:4px}
+.card__mat--poster img{position:absolute;top:6%;left:6%;width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 14px 22px rgba(24,33,43,.28))}
 .card:hover .card__mat img,.card:focus-visible .card__mat img{transform:scale(1.025)}
 .card__title{font-size:var(--t-xl);letter-spacing:-.015em;line-height:1.1}
 .card:hover .card__title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
@@ -139,6 +143,19 @@ p{margin:0}
 .card__facts dt{color:var(--graphite)}
 .card__facts dd{margin:0}
 .card__go{font-size:var(--t-sm);color:var(--pine);text-decoration:underline;text-underline-offset:.2em}
+
+/* ── more work ──────────────────────────────────────────── */
+.more{list-style:none;margin:0;padding:0;display:grid}
+.more__row{
+  display:grid;grid-template-columns:9.5rem minmax(0,2.2fr) minmax(0,1fr);gap:6px 32px;
+  padding-block:22px;border-top:1px solid var(--line);
+}
+.more__row:last-child{border-bottom:1px solid var(--line)}
+.more__kind{font-weight:600;font-size:var(--t-sm)}
+.more__kind span{display:block;font-weight:400;color:var(--graphite)}
+.more__title{font-size:var(--t-lg);letter-spacing:-.01em;line-height:1.25;margin-bottom:8px}
+.more__text{font-family:var(--serif);font-size:1.0625rem;line-height:1.55;max-width:40rem}
+.more__shows{font-size:var(--t-sm);color:var(--graphite);padding-top:4px}
 
 /* ── experience ─────────────────────────────────────────── */
 .xp{list-style:none;margin:0;padding:0;display:grid}
@@ -346,6 +363,14 @@ p{margin:0}
 .sim__tally dt{font-size:var(--t-sm);color:var(--graphite)}
 .sim__tally dd{margin:2px 0 0;font-size:var(--t-xl);font-weight:600;font-variant-numeric:tabular-nums}
 
+/* V1 to V2 comparison (No Cloudy Days) */
+.compare{margin:clamp(28px,4vh,44px) 0;display:grid;gap:22px}
+.compare__row{display:grid;grid-template-columns:7rem minmax(0,1fr) minmax(0,1fr);gap:12px 20px;align-items:start}
+.compare__row > b{font-weight:600;padding-top:4px}
+.compare figure{margin:0;display:grid;gap:8px}
+.compare img{width:100%;max-width:220px;border-radius:16px;border:1px solid var(--line)}
+.compare figcaption{font-size:var(--t-sm);color:var(--graphite)}
+
 /* palette */
 .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px}
 .sw i{display:block;height:56px;border-radius:8px;border:1px solid var(--line)}
@@ -374,12 +399,18 @@ p{margin:0}
 /* ── responsive ─────────────────────────────────────────── */
 @media (max-width:960px){
   .cs-body{grid-template-columns:minmax(0,1fr)}
+  .more__row{grid-template-columns:9.5rem minmax(0,1fr)}
+  .more__shows{grid-column:2}
   .toc{display:none}
   .brief{grid-template-columns:repeat(2,minmax(0,1fr))}
   .about{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:760px){
   .work{grid-template-columns:minmax(0,1fr)}
+  .more__row{grid-template-columns:minmax(0,1fr);gap:4px}
+  .more__shows{grid-column:1}
+  .compare__row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .compare__row > b{grid-column:1/-1}
   .rf{grid-template-columns:minmax(0,1fr)}
   .xp__row{grid-template-columns:minmax(0,1fr);gap:4px}
   .concepts{grid-template-columns:minmax(0,1fr)}
@@ -395,12 +426,12 @@ p{margin:0}
 }
 @media (max-width:520px){
   .brief{grid-template-columns:minmax(0,1fr)}
-  .top__name .long{display:none}
+  .top__name{font-size:var(--t-sm)}
   .top__nav{gap:14px}
   .top__nav .opt{display:none}
 }
-@media (max-width:360px){
-  .top__name{font-size:var(--t-sm)}
+@media (max-width:380px){
+  .top__nav a[href$="#about"]{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

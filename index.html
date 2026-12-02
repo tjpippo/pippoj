@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pippo Jeamanukoolkit</title>
+<title>Thomas Jeamanukoolkit</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Portfolio of Thaks (Pippo) Jeamanukoolkit, product designer and UX researcher studying Human Centered Design & Engineering at the University of Washington.">
-<meta property="og:title" content="Pippo Jeamanukoolkit, product design and UX research">
+<meta name="description" content="Portfolio of Thomas (Thaks) Jeamanukoolkit, product designer and UX researcher studying Human Centered Design & Engineering at the University of Washington.">
+<meta property="og:title" content="Thomas Jeamanukoolkit, product design and UX research">
 <meta property="og:description" content="Case studies in co-design, research and product design: Food Loops and No Cloudy Days.">
 <meta property="og:image" content="images/fl-hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
 
 <header class="top">
   <div class="wrap top__in">
-    <a class="top__name" href="index.html">Thaks <span class="long">(Pippo) </span>Jeamanukoolkit</a>
+    <a class="top__name" href="index.html">Thomas Jeamanukoolkit<span class="top__alt">Thaks Jeamanukoolkit</span></a>
     <nav class="top__nav" aria-label="Main">
       <a href="#work">Work</a>
       <a class="opt" href="#experience">Experience</a>
@@ -30,7 +30,13 @@
 
 <main id="top">
   <section class="wrap hero" aria-labelledby="hero-title">
-    <p class="hero__intro">Hi, I'm <strong>Pippo</strong>. I'm a product designer and UX researcher studying Human Centered Design &amp; Engineering at the University of Washington, graduating June 2027.</p>
+    <div class="hero__lead">
+      <p class="who">
+        <span class="who__name">Thomas Jeamanukoolkit</span>
+        <span class="who__alt">Thaks Jeamanukoolkit</span>
+      </p>
+      <p class="hero__intro">I'm a product designer and UX researcher studying Human Centered Design &amp; Engineering at the University of Washington, graduating June 2027.</p>
+    </div>
 
     <h1 class="hero__title" id="hero-title">Most of my projects start by finding out we were solving the wrong problem.</h1>
 
@@ -46,7 +52,7 @@
     </ul>
 
     <div class="hero__foot">
-      <p>Looking for full-time product design, UX research and product roles from summer 2027.</p>
+      <p>Looking for full-time UX design, product design, UX research and product management roles from summer 2027.</p>
       <a href="#contact">Get in touch</a>
     </div>
   </section>
@@ -66,7 +72,6 @@
         <p class="card__sum">An inventory and surplus app for restaurants. Interviews showed staff had no time to list leftover food, so we moved the product to the moment deliveries arrive.</p>
         <dl class="card__facts">
           <dt>My part</dt><dd>Research synthesis, concepts, interaction and visual design, usability testing</dd>
-          <dt>Team</dt><dd>Four designers</dd>
           <dt>Output</dt><dd>Tested Figma prototype</dd>
         </dl>
         <span class="card__go">Read the Food Loops case study</span>
@@ -79,19 +84,53 @@
         <h3 class="card__title">No Cloudy Days</h3>
         <p class="card__sum">A quit-smoking app and wrist sensor, co-designed with one person who was quitting. His feedback turned a tracker into a tool that protects progress instead of policing it.</p>
         <dl class="card__facts">
-          <dt>My part</dt><dd>Wearable design, V1 documentation, partner testing, design principles</dd>
-          <dt>Team</dt><dd>Four designers, HCDE 315</dd>
+          <dt>My part</dt><dd>Wrist sensor design, V1 documentation, partner feedback session, design principles</dd>
           <dt>Output</dt><dd>App and sensor, two prototype rounds</dd>
         </dl>
         <span class="card__go">Read the No Cloudy Days case study</span>
       </a>
+
     </div>
+  </section>
+
+  <section class="wrap sec" id="more" aria-labelledby="more-title">
+    <div class="sec__head">
+      <h2 class="sec__title" id="more-title">More work</h2>
+      <p class="sec__note">Strategy, field research and a tool proposal</p>
+    </div>
+
+    <ul class="more">
+      <li class="more__row">
+        <p class="more__kind">Strategy<span>Accenture IED Day case challenge</span></p>
+        <div>
+          <h3 class="more__title">Taejai: keeping donors who only give once</h3>
+          <p class="more__text">Thai donation platform Taejai needed to grow giving without growing its costs. I framed it as one question, how to build trust at scale without adding cost, and proposed three moves: a monthly sustainer program with impact tracking and badges, low-cost fundraising events such as a themed run, and a mobile-first onboarding that matches younger donors to causes they already care about.</p>
+        </div>
+        <p class="more__shows">Problem framing, donor research, business model</p>
+      </li>
+      <li class="more__row">
+        <p class="more__kind">Field research<span>UW HCDE, team of four</span></p>
+        <div>
+          <h3 class="more__title">Center Table: how students choose what to eat</h3>
+          <p class="more__text">How can we help students make healthy choices at a UW dining hall? We planned three observation sessions at peak hours, intercept interviews and a survey. In 15 survey responses, students rated access to healthy options 2.5 out of 5 but their willingness to change habits if offered more 3.9 out of 5, and 14 of 15 would wait ten minutes at most in a food line. The early signal: a healthy option that takes longer to get loses.</p>
+        </div>
+        <p class="more__shows">Study design, observation, survey analysis</p>
+      </li>
+      <li class="more__row">
+        <p class="more__kind">Tool proposal<span>HCDE 310, Python</span></p>
+        <div>
+          <h3 class="more__title">A real monthly budget for college students</h3>
+          <p class="more__text">As an international student I could never tell how much a month at UW actually costs. I proposed a tool that asks how you live (on or off campus, cooking or eating out) and builds a monthly budget from public data: tuition from the U.S. College Scorecard API and local rent from the Census API, rendered with Flask, Jinja2 and Plotly, with a CSV export for Excel.</p>
+        </div>
+        <p class="more__shows">APIs, Flask, data visualization</p>
+      </li>
+    </ul>
   </section>
 
   <section class="wrap sec" id="experience" aria-labelledby="xp-title">
     <div class="sec__head">
       <h2 class="sec__title" id="xp-title">Experience</h2>
-      <p class="sec__note">Four summers inside large companies in Bangkok</p>
+      <p class="sec__note">Five summers inside companies and government in Bangkok</p>
     </div>
 
     <ol class="xp" reversed>
@@ -103,7 +142,12 @@
       <li class="xp__row">
         <span class="xp__when">Jun–Aug 2025</span>
         <div><p class="xp__org">Accenture</p><p class="xp__role">Project Manager Intern</p></div>
-        <p class="xp__what">Coordinated two workstreams for Thailand's first fully virtual bank. Resolved 6–10 issues and 2–5 change requests a week, and built a tracker that cut reporting from 2–3 days to same-day.</p>
+        <p class="xp__what">Coordinated two workstreams for Thailand's first fully virtual bank. Resolved 6–10 issues and 2–5 change requests a week, and built a tracker from six status files that cut reporting from 2–3 days to same-day.</p>
+      </li>
+      <li class="xp__row">
+        <span class="xp__when">Jun–Aug 2024</span>
+        <div><p class="xp__org">Fiscal Policy Office, Ministry of Finance</p><p class="xp__role">Macroeconomic Team Intern</p></div>
+        <p class="xp__what">Analyzed the economic impact of factory closures and presented the findings to senior policymakers. Worked with the investment team on forecasts for the Thai economy.</p>
       </li>
       <li class="xp__row">
         <span class="xp__when">Jun–Aug 2023</span>
@@ -117,7 +161,8 @@
       </li>
     </ol>
     <div class="xp__also">
-      <p>President, UW Thai Student Association, 2023–2024</p>
+      <p>Assistant Manager, part-time, Sisi Kay Thai, Seattle, 2022–present</p>
+      <p>President, UW Thai Student Association, 2024–2025, after a year as Head of Event Coordination</p>
       <p>Dining Student Assistant, UW Housing &amp; Food Services, 2025–2026</p>
     </div>
   </section>
@@ -129,7 +174,7 @@
     <div class="about">
       <div>
         <div class="about__bio">
-          <p>I study design at UW and spend my summers in business. At a retailer, an e-commerce group and twice at Accenture, I kept seeing that most product problems are also operations problems: someone has to do the extra step, and usually they don't have time.</p>
+          <p>I study design at UW and spend my summers in business. At a retailer, an e-commerce group, a government ministry and twice at Accenture, I kept seeing that most product problems are also operations problems: someone has to do the extra step, and usually they don't have time. During the school year I'm an assistant manager at a Thai restaurant in Seattle, so I see the same thing from the floor.</p>
           <p>So I start with the people who will have to live with a product, and I let them change my mind.</p>
         </div>
         <ul class="ways">
@@ -150,9 +195,9 @@
 
       <dl class="facts">
         <div><dt>Studying</dt><dd>BS, Human Centered Design &amp; Engineering<br>University of Washington, June 2027</dd></div>
-        <div><dt>Design and research</dt><dd>Figma, wireframing, prototyping, interviews, usability testing, journey mapping, synthesis</dd></div>
+        <div><dt>Design and research</dt><dd>Figma, wireframing, prototyping, co-design, interviews, usability testing, journey mapping, field observation, surveys</dd></div>
         <div><dt>Product and business</dt><dd>Product strategy, market and competitor research, process mapping, executive presentations, issue and change management</dd></div>
-        <div><dt>Technical</dt><dd>HTML/CSS, JavaScript, Python, SQL, R, Excel, Power BI</dd></div>
+        <div><dt>Technical</dt><dd>HTML/CSS, JavaScript, React, Python, SQL, R, Arduino, Excel, Power BI</dd></div>
         <div><dt>Languages</dt><dd>English, Thai</dd></div>
       </dl>
     </div>
@@ -160,15 +205,15 @@
 
   <section class="wrap contact" id="contact" aria-labelledby="contact-title">
     <h2 class="sec__title" id="contact-title">Get in touch</h2>
-    <p class="contact__lede">I'm looking for full-time roles in product design, UX research or product management, starting summer 2027 in the Seattle area.</p>
+    <p class="contact__lede">I'm looking for full-time roles in UX design, product design, UX research or product management, starting summer 2027 in the Seattle area.</p>
     <div class="mail">
       <a class="mail__addr" id="mailAddr" href="mailto:thaks554@gmail.com">thaks554@gmail.com</a>
       <button class="btn" type="button" data-copy="thaks554@gmail.com" data-select="#mailAddr">Copy email</button>
     </div>
     <div class="links">
       <a href="https://www.linkedin.com/in/thaksj" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="resume/Thaks_Jeamanukoolkit_Resume_Design.pdf" target="_blank" rel="noopener">Résumé, design (PDF)</a>
-      <a href="resume/Thaks_Jeamanukoolkit_Resume_Product.pdf" target="_blank" rel="noopener">Résumé, product (PDF)</a>
+      <a href="resume/Thomas_Jeamanukoolkit_Resume_Design.pdf" target="_blank" rel="noopener">Résumé, design (PDF)</a>
+      <a href="resume/Thomas_Jeamanukoolkit_Resume_Product.pdf" target="_blank" rel="noopener">Résumé, product (PDF)</a>
     </div>
     <p class="clocks">
       <span>Seattle <span data-tz="America/Los_Angeles"></span></span>
@@ -178,7 +223,7 @@
 </main>
 
 <footer class="wrap foot">
-  <p>© 2026 Thaks Jeamanukoolkit</p>
+  <p>© 2026 Thomas (Thaks) Jeamanukoolkit</p>
 </footer>
 
 <script src="assets/site.js"></script>

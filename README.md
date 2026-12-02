@@ -1,16 +1,16 @@
-# Pippo Jeamanukoolkit, portfolio
+# Thomas (Thaks) Jeamanukoolkit, portfolio
 
-A static site: open `index.html` in a browser, or upload the whole folder to any static host (GitHub Pages, Netlify, Vercel). No build step.
+A static site with no build step. Live on GitHub Pages from the `pippoj` repo: replace the repo's files with the contents of this folder and push.
 
-- `index.html`: home (hero, work, experience, how I work, contact)
+- `index.html`: home (hero, two case studies, more work, experience, how I work, contact)
 - `work-food-loops.html`, `work-no-cloudy-days.html`: case studies
 - `assets/site.css`: all styles and design tokens (colors at the top)
 - `assets/site.js`: shared behavior (copy email, clocks, contents rail, phone reel)
 - `images/`, `resume/`
 
-## Adding the missing images
+## Images still to add
 
-Some case-study figures stay hidden until their image file exists. Add each image to `images/` with exactly this name:
+Some figures stay hidden until their image exists. Add each to `images/` with exactly this name:
 
 Food Loops
 - fl-concepts.jpg (the three concept sketches)
@@ -19,9 +19,6 @@ Food Loops
 - fl-finals.jpg (final hi-fi screens)
 
 No Cloudy Days
-- ncd-journey-map.jpg
-- ncd-device-sketch.jpg
-- ncd-v1-v2.jpg
-- ncd-01-dashboard.png, ncd-02-breathing.png, ncd-03-checkin.png, ncd-04-risk.png
+- ncd-journey-map.jpg (journey map from the co-design session)
 
-To see where each one goes, open a page with `#draft` at the end of the URL (for example `work-food-loops.html#draft`). Every missing image then shows as a box that names its file.
+To see where each one goes, open a page with `#draft` at the end of the URL, for example `work-food-loops.html#draft`.
