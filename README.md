@@ -2,8 +2,8 @@
 
 A static site with no build step. Live on GitHub Pages from the `pippoj` repo: replace the repo's files with the contents of this folder and push.
 
-- `index.html`: home (hero, two case studies, more work, experience, how I work, contact)
-- `work-food-loops.html`, `work-no-cloudy-days.html`: case studies
+- `index.html`: home (hero, highlights, three case studies, what I bring, more work, experience, about, contact)
+- `work-delivery-tracker.html`, `work-food-loops.html`, `work-no-cloudy-days.html`: case studies
 - `assets/site.css`: all styles and design tokens (colors at the top)
 - `assets/site.js`: shared behavior (copy email, clocks, contents rail, phone reel)
 - `images/`, `resume/`
